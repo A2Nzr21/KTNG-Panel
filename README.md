@@ -58,7 +58,9 @@ The panel gives you a clean dashboard (English, فارسی, and Русский) 
 
 You need a free [Cloudflare](https://dash.cloudflare.com/sign-up) account.
 
-**Option A, Wrangler (recommended):**
+**Option A, one-click:** open the [Deploy to Cloudflare](https://deploy.workers.cloudflare.com/?url=https://github.com/A2Nzr21/KTNG-Panel) page. Cloudflare creates the Worker, KV namespace and D1 database in your account, then deploys. Finish `/install` immediately after it finishes.
+
+**Option B, Wrangler (CLI):**
 
 ```bash
 npm ci
@@ -69,7 +71,7 @@ npx wrangler d1 create ktng-panel
 npx wrangler deploy
 ```
 
-**Option B, Cloudflare dashboard:** create a KV namespace and a D1 database, create a Worker, paste `worker.js`, then bind them as `KV` and `DB` in Settings > Bindings. If the editor rejects the ~1.6 MB file, use Wrangler.
+**Option C, Cloudflare dashboard:** create a KV namespace and a D1 database, create a Worker, paste `worker.js`, then bind them as `KV` and `DB` in Settings > Bindings. If the editor rejects the ~1.6 MB file, use Wrangler.
 
 After it deploys, open `https://<your-worker>.workers.dev/install` immediately, finish the short setup, and set your admin login before sharing the URL. That is your panel.
 

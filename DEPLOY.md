@@ -10,7 +10,25 @@ KTNG Panel runs on a single Cloudflare Worker on the free plan. It serves the ad
 - a D1 database bound as `DB` (settings, users, usage, logs, auth);
 - no admin password yet: the first person to open `/install` sets it, so finish setup immediately after the deploy. `KTNG_CLAIM_TOKEN` is reserved for a future build and is not read by 5.0.0.
 
-## Option A: Wrangler (recommended)
+## One-click install (recommended)
+
+Open the Cloudflare deploy page for this repository:
+
+```
+https://deploy.workers.cloudflare.com/?url=https://github.com/A2Nzr21/KTNG-Panel
+```
+
+Cloudflare creates the Worker named `ktng-panel`, a KV namespace and a D1 database in your own account, then deploys. Nothing is installed on your computer and no API token is pasted anywhere.
+
+After it finishes, open the printed Worker URL and finish setup right away:
+
+```
+https://ktng-panel.<your-subdomain>.workers.dev/install
+```
+
+This build does not gate first-run setup with a token: whoever opens `/install` first sets the admin password. Do it immediately, before sharing the address. Then `/admin` is your panel.
+
+## Option A: Wrangler (CLI)
 
 You need Node.js 20 or newer.
 

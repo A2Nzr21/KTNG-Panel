@@ -5,7 +5,7 @@
   "compatibility_date": "2026-07-30",
   "compatibility_flags": ["nodejs_compat"],
   "d1_databases": [
-    { "binding": "DB" }
+    { "binding": "DB", "database_name": "ktng-panel" }
   ],
   "kv_namespaces": [
     { "binding": "KV" }
