@@ -11,3 +11,7 @@ node_modules/
 # Deploy to Cloudflare to decide which secrets to prompt for. Real secrets
 # still stay out via the .dev.vars rules above.
 !.dev.vars.example
+
+# local Cloudflare auth for deploy runs
+.cf-token
+wrangler.local.jsonc
