@@ -88,7 +88,7 @@ Repositories created from this project include a daily **Check for KTNG updates*
 3. Copy that user's link and send it to them.
 4. They open it on their phone, pick **Auto**, **Base64**, or **Clash**, and import it into their app.
 
-The recommended client is **[KTNG Client](https://github.com/A2Nzr21/KTNG-Panel)** (iOS, Android, and desktop). Any standard client that reads Base64 or Clash also works.
+Any standard client that reads Base64, Clash, or sing-box also works.
 
 ## Clients
 
